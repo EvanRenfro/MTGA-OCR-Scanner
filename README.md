@@ -4,6 +4,9 @@ A small Python project that captures the visible card names in an MTG Arena
 reveal window, reads them with OCR, looks them up using the Scryfall API, and
 prints a combined card list.
 
+Made specifically for Standard in MTGA, checks against the Scryfall's API for Standard legal cards
+and expects 4 cards to be the maximum amount possible.
+
 This project was created as a learning project for working with screen
 capture, OCR, image processing, keyboard shortcuts, and web APIs.
 
